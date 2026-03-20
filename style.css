@@ -1,0 +1,88 @@
+/* 全局樣式 */
+body {
+    background-color: #ff7526; /* 設定背景顏色 */
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* 使內容置中 */
+}
+
+/* 主要容器 */
+.box {
+    background-color: white; /* 設定白色背景 */
+    border-radius: 8px;
+    width: 80%;
+    max-width: 800px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+}
+
+/* 頂部區域 */
+.top {
+    height: 330px;
+    background-image: url('https://pic.pimg.tw/sidney6811/1529508979-1559019819_n.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-end;
+    padding-left: 20px;
+    padding-bottom: 20px;
+}
+
+.name {
+    font-size: 2.5rem;
+    color: white;
+    margin: 0;
+}
+
+.smallText {
+    font-size: 1rem;
+    color: #fff;
+    margin-left: 10px;
+}
+
+/* 底部資訊區 */
+.bottom ul {
+    list-style: none;
+    padding-left: 0;
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.bottom ul li {
+    margin: 10px 0;
+}
+
+.bottom h3 {
+    display: inline-block;
+    font-weight: bold;
+    margin-right: 8px;
+    color: #333;
+}
+
+/* 按鈕區 */
+.buttons {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.buttons a {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #ff6f00;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    margin: 10px 15px;
+    font-size: 1.1rem;
+    transition: background-color 0.3s;
+}
+
+.buttons a:hover {
+    background-color: #e55a00;
+}
